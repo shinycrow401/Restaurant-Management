@@ -1,12 +1,14 @@
-﻿using System;
+﻿using DAL;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace BLL
+namespace GUI
 {
-    public class Class1
+    public class GlobalData
     {
+        public static Employee EMPLOYEE;
     }
 }
